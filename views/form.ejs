@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">  
+  <title>Form</title>
+</head>
+<body>
+  <h1> Mini Messageboard </h1>
+  <form method="POST" action="/new" class="form-container">
+
+    <label>
+      Write your message:
+      <input type="text" id="message" name="message" placeholder="message" required>
+    </label>
+
+    <label for="name">
+      Your name:
+      <input type="text" id="name" name="name" placeholder="name" required>
+    </label>
+
+    <button type="submit" style="cursor: pointer;">
+      Submit
+    </button>
+
+  </form>
+</body>
+</html>
